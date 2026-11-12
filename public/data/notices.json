@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-11-06T15:56:22.802Z",
+  "generatedAt": "2026-11-12T16:49:40.120Z",
   "notices": [
+    {
+      "id": "gndec-erp-notice-board-3e64c6b842556a2a",
+      "title": "Struck_off_Notice 45_12.11.26",
+      "date": "2026-11-12",
+      "displayDate": "November 12, 2026",
+      "url": "https://erp.gndec.ac.in/noticeboard/struck-off-notice-45-121126",
+      "author": "administrator",
+      "source": "GNDEC ERP Notice Board",
+      "kind": "admin"
+    },
+    {
+      "id": "gndec-erp-notice-board-9a488c04cc8f741b",
+      "title": "Struck_off_Notice_44_25.07.26",
+      "date": "2026-11-12",
+      "displayDate": "November 12, 2026",
+      "url": "https://erp.gndec.ac.in/noticeboard/struck-off-notice-44-250726",
+      "author": "administrator",
+      "source": "GNDEC ERP Notice Board",
+      "kind": "admin"
+    },
     {
       "id": "gndec-erp-notice-board-4e91cea1eef4810d",
       "title": "Tentative Date Sheet for Regular End Semester Examinations – November 2026",
