@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-01T22:41:00.752Z",
+  "generatedAt": "2026-12-02T21:36:34.680Z",
   "notices": [
+    {
+      "id": "gndec-erp-notice-board-abe3ea6dba351d01",
+      "title": "Final date sheet for End Semester Examinations Nov -2026",
+      "date": "2026-12-02",
+      "displayDate": "December 2, 2026",
+      "url": "https://erp.gndec.ac.in/noticeboard/final-date-sheet-for-end-semester-examinations-nov-2026",
+      "author": "coe_office",
+      "source": "GNDEC ERP Notice Board",
+      "kind": "exam"
+    },
     {
       "id": "gndec-erp-notice-board-8da14e5ec61af7a2",
       "title": "2026 Admissions ID Passwords University",
