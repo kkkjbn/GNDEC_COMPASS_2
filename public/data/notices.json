@@ -1,6 +1,26 @@
 {
-  "generatedAt": "2026-12-02T21:36:34.680Z",
+  "generatedAt": "2026-12-04T01:07:25.041Z",
   "notices": [
+    {
+      "id": "gndec-erp-notice-board-5b53ed19d2c78ed6",
+      "title": "Admit Card for the End Semester Examination Nov-2026",
+      "date": "2026-12-03",
+      "displayDate": "December 3, 2026",
+      "url": "https://erp.gndec.ac.in/noticeboard/admit-card-for-the-end-semester-examination-nov-2026",
+      "author": "coe_office",
+      "source": "GNDEC ERP Notice Board",
+      "kind": "exam"
+    },
+    {
+      "id": "gndec-erp-notice-board-4b61c109c83354d6",
+      "title": "Instructions for ESE Nov-2026",
+      "date": "2026-12-03",
+      "displayDate": "December 3, 2026",
+      "url": "https://erp.gndec.ac.in/noticeboard/instructions-for-ese-nov-2026",
+      "author": "coe_office",
+      "source": "GNDEC ERP Notice Board",
+      "kind": "general"
+    },
     {
       "id": "gndec-erp-notice-board-abe3ea6dba351d01",
       "title": "Final date sheet for End Semester Examinations Nov -2026",
