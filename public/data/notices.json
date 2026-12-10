@@ -1,6 +1,16 @@
 {
-  "generatedAt": "2026-12-04T13:53:34.372Z",
+  "generatedAt": "2026-12-10T19:43:46.979Z",
   "notices": [
+    {
+      "id": "gndec-erp-notice-board-39a3cd5e575691b1",
+      "title": "Change of Examination Venue for Engineering Graphics and Design (2018 Scheme)",
+      "date": "2026-12-10",
+      "displayDate": "December 10, 2026",
+      "url": "https://erp.gndec.ac.in/noticeboard/change-of-examination-venue-for-engineering-graphics-and-design-2018-scheme",
+      "author": "coe_office",
+      "source": "GNDEC ERP Notice Board",
+      "kind": "exam"
+    },
     {
       "id": "gndec-erp-notice-board-ce37006c926ffc2c",
       "title": "Open elective-II choice notice with Syllabus for session Jan-June 2027",
